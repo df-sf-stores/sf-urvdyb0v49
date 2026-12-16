@@ -1,4 +1,4 @@
-import { Image, Link, MerchantImage, useCollections, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Image, Link, MerchantImage, useCollections, useStorefront } from '@shopevy/storefront-core/theme'
 import { Layout } from '../components/Layout'
 import styles from '../styles/page.module.css'
 

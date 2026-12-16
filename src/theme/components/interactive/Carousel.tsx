@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { useMediaQuery, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useMediaQuery, useStorefront } from '@shopevy/storefront-core/theme'
 import { ArrowIcon } from '../Icons'
 import styles from '../../styles/home.module.css'
 

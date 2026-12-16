@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { Checkbox, Link, Select, TextField, useLoadOnScroll, useStorefront, type Listing, type SortKey } from '@dripfunnel/storefront-core/theme'
+import { Checkbox, Link, Select, TextField, useLoadOnScroll, useStorefront, type Listing, type SortKey } from '@shopevy/storefront-core/theme'
 import { CloseIcon } from '../Icons'
 import { GridPlaceholder, ProductGrid, type Columns } from '../ProductCard'
 import { Notice } from '../Notice'

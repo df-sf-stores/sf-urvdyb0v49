@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { Image, Link, MerchantImage, ThemeImage, useCollections, useStorefront, type CollectionCard } from '@dripfunnel/storefront-core/theme'
+import { Image, Link, MerchantImage, ThemeImage, useCollections, useStorefront, type CollectionCard } from '@shopevy/storefront-core/theme'
 import { ArrowIcon, CashIcon, LockIcon, ReturnIcon, TruckIcon } from './Icons'
 import styles from '../styles/home.module.css'
 

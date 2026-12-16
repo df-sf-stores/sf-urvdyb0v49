@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { ConsentBanner, ConsentSettingsButton, Link, PreviewBanner, StoreLogo, ThemeImage, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { ConsentBanner, ConsentSettingsButton, Link, PreviewBanner, StoreLogo, ThemeImage, useStorefront } from '@shopevy/storefront-core/theme'
 import { FloatingActions } from './interactive/FloatingActions'
 import { FooterGroup } from './interactive/FooterGroup'
 import { Masthead } from './interactive/Masthead'

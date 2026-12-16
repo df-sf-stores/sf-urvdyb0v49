@@ -1,4 +1,4 @@
-import type { Listing } from '@dripfunnel/storefront-core/theme'
+import type { Listing } from '@shopevy/storefront-core/theme'
 import { FilterPanel, ListingBody } from './interactive/Filters'
 import styles from '../styles/shop.module.css'
 

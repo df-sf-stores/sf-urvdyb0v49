@@ -1,7 +1,7 @@
 'use client'
 
 import { useRef } from 'react'
-import { Link, useReducedMotion, useScrollProgress, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, useReducedMotion, useScrollProgress, useStorefront } from '@shopevy/storefront-core/theme'
 import { WhatsAppIcon } from '../Icons'
 import styles from '../../styles/layout.module.css'
 

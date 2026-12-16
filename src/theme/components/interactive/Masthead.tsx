@@ -18,7 +18,7 @@ import {
   type CollectionCard,
   type MenuItem,
   type Photo,
-} from '@dripfunnel/storefront-core/theme'
+} from '@shopevy/storefront-core/theme'
 import { AccountIcon, BagIcon, CaretIcon, CloseIcon, HeartIcon, MenuIcon, PauseIcon, SearchIcon } from '../Icons'
 import shop from '../../styles/shop.module.css'
 import styles from '../../styles/layout.module.css'

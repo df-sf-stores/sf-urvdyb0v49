@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { Image, useStorefront, Video, type Photo, type VideoFile } from '@dripfunnel/storefront-core/theme'
+import { Image, useStorefront, Video, type Photo, type VideoFile } from '@shopevy/storefront-core/theme'
 import { ArrowIcon, CloseIcon, ZoomIcon } from '../Icons'
 import styles from '../../styles/product.module.css'
 

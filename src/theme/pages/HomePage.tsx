@@ -1,4 +1,4 @@
-import { useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useStorefront } from '@shopevy/storefront-core/theme'
 import { Categories, Collections, Story, Trust, Visit } from '../components/HomeSections'
 import { HeroSlider } from '../components/interactive/HeroSlider'
 import { ProductTabs } from '../components/interactive/ProductTabs'
